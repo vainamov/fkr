@@ -1,0 +1,85 @@
+@import '@/styles/index';
+
+@layer components {
+  .base {
+    align-items: center;
+    appearance: none;
+    background-color: var(--mmh-button-bg, var(--mmh-color-canvas-inset));
+    border: 1px solid var(--mmh-button-border, var(--mmh-color-border-muted));
+    border-radius: $border-radius-medium;
+    box-shadow: var(--mmh-shadow-small), 0 0 0 0 var(--mmh-button-ring, var(--mmh-color-neutral-muted));
+    color: var(--mmh-button-text);
+    cursor: pointer;
+    display: flex;
+    flex-shrink: 0;
+    font-weight: 600;
+    justify-content: center;
+    transition: background-color .2s, box-shadow .2s;
+    user-select: none;
+    white-space: nowrap;
+
+    &:hover {
+      background-color: var(--mmh-button-hover-bg, var(--mmh-color-canvas-subtle));
+    }
+
+    &:active,
+    &[aria-expanded="true"] {
+      background-color: var(--mmh-button-selected-bg, var(--mmh-color-canvas-default));
+    }
+
+    &:focus {
+      background-color: var(--mmh-button-selected-bg, var(--mmh-color-canvas-default));
+      box-shadow: var(--mmh-shadow-small), 0 0 0 0.25rem var(--mmh-button-ring, var(--mmh-color-neutral-muted));
+    }
+
+    &[mmh-size="x-small"] {
+      font-size: 0.75rem;
+      height: 1.5rem;
+      min-width: 1.5rem;
+      padding-inline: 0.5rem;
+    }
+
+    &[mmh-size="small"] {
+      font-size: 0.875rem;
+      height: 1.75rem;
+      min-width: 1.75rem;
+      padding-inline: 0.5rem;
+    }
+
+    &[mmh-size="medium"] {
+      height: 2rem;
+      min-width: 2rem;
+      padding-inline: 0.5rem;
+    }
+
+    &[mmh-size="large"] {
+      height: 2.25rem;
+      min-width: 2.25rem;
+      padding-inline: 0.75rem;
+    }
+
+    &[mmh-size="x-large"] {
+      height: 2.5rem;
+      min-width: 2.5rem;
+      padding-inline: 0.875rem;
+    }
+
+    &[mmh-variant="primary"] {
+      --mmh-button-bg: var(--mmh-button-primary-bg);
+      --mmh-button-hover-bg: var(--mmh-button-primary-hover-bg);
+      --mmh-button-selected-bg: var(--mmh-button-primary-selected-bg);
+      --mmh-button-border: var(--mmh-button-primary-border);
+      --mmh-button-ring: var(--mmh-button-primary-ring);
+      --mmh-button-text: var(--mmh-button-primary-text);
+    }
+
+    &[mmh-variant="secondary"] {
+      --mmh-button-bg: var(--mmh-button-secondary-bg);
+      --mmh-button-hover-bg: var(--mmh-button-secondary-hover-bg);
+      --mmh-button-selected-bg: var(--mmh-button-secondary-selected-bg);
+      --mmh-button-border: var(--mmh-button-secondary-border);
+      --mmh-button-ring: var(--mmh-button-secondary-ring);
+      --mmh-button-text: var(--mmh-button-secondary-text);
+    }
+  }
+}

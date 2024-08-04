@@ -1,0 +1,43 @@
+@import url('fonts/bluu.css');
+@import url('normalize.css');
+
+@layer reset {
+  *, *::after, *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--mmh-color-canvas-default);
+    color: var(--mmh-color-text-default);
+    height: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html,
+  body {
+    max-width: 100vw;
+    overflow-x: clip;
+  }
+
+  body {
+    /* background-attachment: fixed; */
+    /* background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='2' fill='%23FFFFFF10' /%3E%3C/svg%3E"); */
+    /* background-repeat: repeat; */
+    /* background-size: 1rem 1rem; */
+    font-size: 16px;
+    line-height: 1.5;
+    min-height: 100%;
+
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+  }
+}
