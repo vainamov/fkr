@@ -12,7 +12,7 @@
 
   <body>
     <main>
-      <div class="striped-divider" style="height: 0.5rem"></div>
+      <div class="striped-divider"></div>
 
       <header class="hero">
         <figure class="flags">
@@ -63,7 +63,7 @@
             <source type="image/webp" srcset="./assets/clumsy-as-usual.webp">
             <img alt="Me, smiling into the camera while holding a cool pack to the back of head" height="192" src="./assets/clumsy-as-usual.jpg" width="289">
           </picture>
-          <figcaption class="dimmed">'tis I</figcaption>
+          <figcaption class="dimmed erode">'tis I</figcaption>
         </figure>
       </header>
 
@@ -73,12 +73,12 @@
           I'm a curious nature, passionately making cool stuff for the web.
         </p>
 
-        <p style="margin-top: 2rem">
+        <p class="mt-m">
           Currently I'm crafting impactful web experiences at <a href="https://neoskop.de" target="_blank">Neoskop</a>.
           I'm also the lead frontend developer at Cowzy, where my friends and I build <a href="https://cardgourmet.com" target="_blank">Cardgourmet</a> &mdash; a cross-TCG card platform.
         </p>
 
-        <p style="margin-top: 2rem">
+        <p class="mt-m">
           Outside of work I enjoy music, <a href="https://literal.club/vainamo" target="_blank">reading</a>, <a href="https://vainamo.me" target="_blank">gaming</a>, discovering Europe <a href="https://traewelling.de/@vainamo" target="_blank">on rails</a>, playing tabletop MTG commander and spending time with my two cats <a href="https://www.instagram.com/p/CybXW2oL77P/?img_index=4" target="_blank">Emma and Nele</a>.
         </p>
 
@@ -101,21 +101,21 @@
             <svg height="20" role="presentation" viewBox="0 0 24 24" width="20"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" style="fill: currentcolor;"></path></svg>
           </a>
 
-          <p class="dimmed" style="font-size: 0.875rem">or write a mail to (my first name) at (this domain)</p>
+          <p class="dimmed erode">or write a mail to (my first name) at (this domain)</p>
         </div>
       </section>
 
-      <div class="striped-divider" style="height: 0.5rem; margin-block: var(--divider-spacing)"></div>
+      <div class="striped-divider" style="margin-block: var(--divider-spacing)"></div>
 
       <section>
         <h2>Experience</h2>
         <h3>Professional Career</h3>
 
-        <ul class="compact-list">
+        <ul class="career-list">
           <li>
-            <p style="font-weight: 600">Application Developer at Neoskop GmbH</p>
+            <p class="title">Application Developer at Neoskop GmbH</p>
             <p class="dimmed metadata supply-sans">2022&ndash;Now | Hannover</p>
-            <p style="font-size: 1rem; margin-top: 0.75rem">
+            <p class="description">
               Build and maintain product configurators for nationwide energy supplier Enercity AG.
             </p>
             <ul class="tags">
@@ -133,9 +133,9 @@
           </li>
 
           <li>
-            <p style="font-weight: 600">Software-Engineer at 42 N.E.R.D.S. GmbH</p>
+            <p class="title">Software-Engineer at 42 N.E.R.D.S. GmbH</p>
             <p class="dimmed metadata supply-sans">2020&ndash;2022 | Uelzen</p>
-            <p style="font-size: 1rem; margin-top: 0.75rem">
+            <p class="description">
               Built and released a document sharing app for iOS and Android.
               Developed and configured Odoo ERP integrations for small to medium-sized businesses.
             </p>
@@ -153,9 +153,9 @@
           </li>
 
           <li>
-            <p style="font-weight: 600">Studied at Ostfalia &ndash; University of Applied Sciences</p>
+            <p class="title">Studied at Ostfalia &ndash; University of Applied Sciences</p>
             <p class="dimmed metadata supply-sans">2016&ndash;2021 | Suderburg</p>
-            <p style="font-size: 1rem; margin-top: 0.75rem">
+            <p class="description">
               Graduated as Bachelor of Science in Applied Computer Science (undergraduate studies).
             </p>
             <ul class="tags">
@@ -174,11 +174,11 @@
 
         <h3 style="margin-top: 3rem">Noteworthy Side-Projects</h3>
 
-        <ul class="column-list">
+        <ul class="project-list">
           <li>
             <p class="dimmed supply-mono" style="flex-shrink: 0">2023&ndash;<br />Now</p>
             <div>
-              <p style="font-weight: 600">Cardgourmet</p>
+              <p class="title">Cardgourmet</p>
               <p class="dimmed metadata supply-sans">Co-Founder / Web Developer</p>
               <p style="margin-top: 0.5rem">
                 All-in-one trading card platform with database, powerful search engine and more to come.
@@ -194,7 +194,7 @@
           <li>
             <p class="dimmed supply-mono" style="flex-shrink: 0">2023&ndash;<br />Now</p>
             <div>
-              <p style="font-weight: 600">Aboard</p>
+              <p class="title">Aboard</p>
               <p class="dimmed metadata supply-sans">Co-Founder / Web Developer</p>
               <p style="margin-top: 0.5rem">
                 Alternative webclient for the public transport tracking service Traewelling focused on mobile UX.
@@ -211,7 +211,7 @@
           <li>
             <p class="dimmed supply-mono" style="flex-shrink: 0">2021&ndash;<br />Now</p>
             <div>
-              <p style="font-weight: 600">Benevoland</p>
+              <p class="title">Benevoland</p>
               <p class="dimmed metadata supply-sans">Brand and Game Designer / Web Developer</p>
               <p style="margin-top: 0.5rem">
                 Independent software studio developing unique video games like <a href="https://benevo.land" target="_blank">Shenanigans</a>.
@@ -228,7 +228,7 @@
           <li>
             <p class="dimmed supply-mono" style="flex-shrink: 0">2014&ndash;<br />Now</p>
             <div>
-              <p style="font-weight: 600">Team FΞSTIVΛL</p>
+              <p class="title">Team FΞSTIVΛL</p>
               <p class="dimmed metadata supply-sans">Co-Founder / Developer</p>
               <p style="margin-top: 0.5rem">
                 A group of friends developing software, websites and apps.
@@ -250,7 +250,7 @@
           <li>
             <p class="dimmed supply-mono" style="flex-shrink: 0">2019&ndash;<br />2021</p>
             <div>
-              <p style="font-weight: 600">Volix UG (haftungsbeschränkt)</p>
+              <p class="title">Volix UG (haftungsbeschränkt)</p>
               <p class="dimmed metadata supply-sans">Team Manager / Lead Web Developer / Brand Designer</p>
               <p style="margin-top: 0.5rem">
                 Development and operation of the video game network RewisServer.
@@ -270,7 +270,7 @@
         </ul>
       </section>
 
-      <div class="striped-divider" style="height: 0.5rem; margin-block: var(--divider-spacing)"></div>
+      <div class="striped-divider" style="margin-block: var(--divider-spacing)"></div>
 
       <section>
         <h2>About me</h2>
@@ -314,7 +314,7 @@
         </div>
       </section>
 
-      <div class="striped-divider" style="height: 0.5rem; margin-block: var(--divider-spacing)"></div>
+      <div class="striped-divider" style="margin-block: var(--divider-spacing)"></div>
 
       <section>
         <h2>Colophon</h2>
@@ -323,20 +323,20 @@
           It forgoes any JavaScript, doesn't track you, won't store cookies and <a href="https://websitecarbon.com/website/fkr-fi/">visiting it emits only 0.02 g of CO<sub>2</sub></a>.
         </p>
 
-        <h3 style="margin-top: 1.5rem">Domain</h3>
+        <h3 class="mt-s">Domain</h3>
         <p style="font-size: 1rem">
           I have a habit of buying domains. In 2022 I got my mind set on buying a short .fi domain,
           so I did the obvious thing and wrote a bot to test every 3-letter combination.
           Through sheer luck, one of the few available at that time happened to perfectly match my name.
         </p>
 
-        <h3 style="margin-top: 1.5rem">Flags</h3>
+        <h3 class="mt-s">Flags</h3>
         <p style="font-size: 1rem">I once made these &mdash; all maritime letter signal flags, for that matter &mdash; myself in Figma.</p>
 
-        <h3 style="margin-top: 1.5rem">Typography</h3>
+        <h3 class="mt-s">Typography</h3>
         <p style="font-size: 1rem"><a href="https://fontshare.com/fonts/erode" target="_blank">Erode</a>, <a href="https://pangrampangram.com/products/supply" target="_blank">PP Supply Mono and Sans</a>, <a href="https://github.com/erikdkennedy/figtree" target="_blank">Figtree</a></p>
 
-        <h3 style="margin-top: 1.5rem">Shoutouts</h3>
+        <h3 class="mt-s">Shoutouts</h3>
         <p style="font-size: 1rem">
           These are &mdash; in no particular order &mdash; people that support me, motivate and inspire me or I'm just grateful for to have in my life.
           It's in no way complete since not everyone has somewhere to link to, but I hope those people know they're meant to be included.
@@ -355,10 +355,10 @@
         </ul>
       </section>
 
-      <div class="striped-divider" style="height: 0.5rem; margin-block: 8rem 1.5rem"></div>
+      <div class="striped-divider" style="margin-block: 8rem 1.5rem"></div>
 
-      <footer>
-        <p class="dimmed supply-sans" style="font-size: 0.75rem; text-align: center; text-transform: uppercase">
+      <footer class="footer">
+        <p class="dimmed supply-sans">
           You're officially awesome if you've read this far!<br />
           <span style="font-family: 'Figtree'">&copy;</span> 2025 &mdash; Fabian Krahtz
         </p>

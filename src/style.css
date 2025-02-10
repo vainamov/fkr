@@ -4,9 +4,6 @@
   padding: 0;
 }
 
-/* #0AECCC */
-/* #104F55 */
-
 body {
   background-color: #0D1C1C;
   color: #EEF4ED;
@@ -39,7 +36,6 @@ main {
 a:not(.social-link) {
   color: inherit;
   position: relative;
-  /* text-decoration: underline 1px solid #104F55; */
   text-decoration: underline 1px solid #0AECCC;
   text-decoration-color: #0AECCC;
   text-underline-offset: 3px;
@@ -94,24 +90,7 @@ p {
   font-size: 1.125rem;
 }
 
-.column-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  list-style: none;
-  margin-block: 1.5rem;
-
-  > li {
-    display: flex;
-    gap: 1rem;
-  }
-
-  p {
-    font-size: 1rem;
-  }
-}
-
-.compact-list {
+.career-list {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
@@ -122,6 +101,18 @@ p {
     border-top: 1px dashed #104F55;
     padding-top: 1.5rem;
   }
+
+  .description {
+    font-size: 1rem;
+    margin-top: 0.75rem;
+  }
+}
+
+.career-list,
+.project-list {
+  .title {
+    font-weight: 600;
+  }
 }
 
 .connect-options {
@@ -131,9 +122,7 @@ p {
   gap: 1rem;
 
   > p {
-    font-family: "Erode";
-    font-style: italic;
-    font-weight: 500;
+    font-size: 0.875rem;
     width: 100%;
   }
 
@@ -142,8 +131,13 @@ p {
   }
 }
 
+.erode {
+  font-family: "Erode";
+  font-style: italic;
+  font-weight: 500;
+}
+
 .dimmed {
-  /* color: #EAEACF; */
   opacity: 0.5;
 }
 
@@ -164,10 +158,15 @@ p {
     color: #FFD49D;
     font-size: 0.75rem;
     line-height: 1;
-    /* text-shadow: 1ch 0.5rem #E8DEDA; */
     transform: translateX(-0.0625rem);
     width: 24px;
   }
+}
+
+.footer p {
+  font-size: 0.75rem;
+  text-align: center;
+  text-transform: uppercase;
 }
 
 .hero {
@@ -185,12 +184,6 @@ p {
   right: 1rem;
   top: 7rem;
   z-index: -1;
-
-  figcaption {
-    font-family: "Erode";
-    font-style: italic;
-    font-weight: 500;
-  }
 
   img {
     border-radius: 0.5rem;
@@ -217,6 +210,31 @@ p {
 .metadata {
   font-size: 0.875rem !important;
   font-weight: 300;
+}
+
+.mt-m {
+  margin-top: 2rem;
+}
+
+.mt-s {
+  margin-top: 1.5rem;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  list-style: none;
+  margin-block: 1.5rem;
+
+  > li {
+    display: flex;
+    gap: 1rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
 }
 
 .simple-list {
@@ -293,6 +311,7 @@ p {
     transparent 100%
   );
   background-size: 4px 4px;
+  height: 0.5rem;
 }
 
 .supply-mono {
